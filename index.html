@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danna Lesmes</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .conten-principal {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            max-width: 1000px;
+            width: 100%;
+        }
+        .conten-imagen {
+            flex-shrink: 0;
+        }
+        .marco {
+            background: linear-gradient(135deg, #ff3e9e, #ff9f1c, #86e01f, #22a7ff, #8b3aff);
+            padding: 10px;
+            border: 4px solid #2b0a3d;
+            border-radius: 30px;
+            transform: rotate(-3deg);
+            box-shadow: 8px 8px 0 rgba(43,10,61,.35);
+            transition: transform .3s;
+        }
+        .marco:hover {
+            transform: rotate(0deg) scale(1.03);
+        }
+        .marco img {
+            display: block;
+            width: 280px;
+            max-width: 100%;
+            border-radius: 22px;
+            border: 3px solid #fff;
+        }
+        .cont-parrafo {
+            max-width: 620px;
+            flex: 1 1 340px;
+        }
+        .p-nombre {
+            color: #ff3e9e;
+            font-size: 34px;
+            text-align: center;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 0 #ffd6ec;
+        }
+        .parrafo {
+            color: #5c1eb8;
+            text-align: center;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        .botones_1 {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .horario {
+            background: rgba(255,255,255,.94);
+            border: 4px solid #2b0a3d;
+            border-radius: 26px;
+            box-shadow: 8px 8px 0 rgba(43,10,61,.3), 0 14px 28px rgba(0,0,0,.25);
+            margin-top: 30px;
+            padding: 22px;
+            overflow-x: auto;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .h-titulo {
+            color: #ff3e9e;
+            text-align: center;
+            margin-bottom: 14px;
+            font-size: 28px;
+        }
+        .tabla {
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        .tabla th, .tabla td {
+            border: 2px solid #2b0a3d;
+            padding: 8px 10px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .tabla th {
+            background: linear-gradient(180deg, #ff9ac8, #ff3e9e);
+            color: #fff;
+            text-shadow: 1px 1px 0 rgba(0,0,0,.3);
+        }
+        .tabla td:first-child {
+            background: linear-gradient(180deg, #c79bff, #8b3aff);
+            color: #fff;
+        }
+        .tabla tr:nth-child(even) td {
+            background: #f7e8ff;
+        }
+        .tabla.colorido th {
+            background: linear-gradient(180deg, #c6ff6e, #86e01f);
+        }
+        .tabla.colorido td:first-child {
+            background: linear-gradient(180deg, #ffd06e, #ff9f1c);
+        }
+        .tabla.colorido tr:nth-child(even) td {
+            background: #e6f7ff;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="titulo">Danna ✨</h1>
+    <p id="saludo"></p>
+
+    <div class="conten-principal">
+        <div class="conten-imagen">
+            <div class="marco">
+                <img src="Foto_3.png" alt="Danna">
+            </div>
+        </div>
+
+        <div class="tarjeta cont-parrafo">
+            <h2 class="p-nombre">Danna Lesmes</h2>
+            <p class="parrafo">Hola soy Danna estudiante de noveno B, tengo 14 años,
+            me gusta el futbol y el maquillaje, mis
+            géneros musicales favoritos son el reggaeton y la salsa, mi comida favorita es la pasta, mi color
+            favorito es el azul y el negro y mi hobby es hacer escuchar musica.</p>
+
+            <div class="botones_1">
+                <button class="boton naranja" onclick="toggleHorario()">Horario 📅</button>
+                <button class="boton verde" onclick="colorearHorario()">Colorear 🎨</button>
+                <button class="boton morado" onclick="irRegistro()">Registro ✍️</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="horario">
+        <h3 class="h-titulo">Horario 📅</h3>
+        <table class="tabla">
+            <tr>
+                <th>tiempo</th>
+                <th>Día 1</th>
+                <th>Día 2</th>
+                <th>Día 3</th>
+                <th>Día 4</th>
+                <th>Día 5</th>
+                <th>Día 6</th>
+                <th>Día 7</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>sociales</td>
+                <td>matemáticas</td>
+                <td>física</td>
+                <td>inglés</td>
+                <td>matemáticas</td>
+                <td>my english lab</td>
+                <td>edu.física</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>español</td>
+                <td>edu.física</td>
+                <td>matemáticas</td>
+                <td>sociales</td>
+                <td>biología</td>
+                <td>francés</td>
+                <td>matemáticas</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>descanso</td>
+                <td>descanso</td>
+                <td>descanso</td>
+                <td>descanso</td>
+                <td>descanso</td>
+                <td>descanso</td>
+                <td>descanso</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>biología</td>
+                <td>informática</td>
+                <td>skills</td>
+                <td>español</td>
+                <td>dibujo</td>
+                <td>inglés</td>
+                <td>biología</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>cátedra</td>
+                <td>sociales</td>
+                <td>inglés</td>
+                <td>ética</td>
+                <td>dibujo</td>
+                <td>química</td>
+                <td>sociales</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>matemáticas</td>
+                <td>español</td>
+                <td>biología</td>
+                <td>biología</td>
+                <td>sociales</td>
+                <td>informática</td>
+                <td>español</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>inglés</td>
+                <td>francés</td>
+                <td>danzas</td>
+                <td>matemáticas</td>
+                <td>danzas</td>
+                <td>matemáticas</td>
+                <td>sociales</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>informática</td>
+                <td>filosofía</td>
+                <td>educación física</td>
+                <td>francés</td>
+                <td>español</td>
+                <td>educación física</td>
+                <td>inglés</td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+        function toggleHorario() {
+            const horario = document.querySelector('.horario');
+            horario.style.display = horario.style.display === 'none' ? 'block' : 'none';
+        }
+
+        function colorearHorario() {
+            const tabla = document.querySelector('.tabla');
+            tabla.classList.toggle('colorido');
+        }
+
+        function irRegistro() {
+            window.location.href = 'registro.html';
+        }
+
+        const usuario = JSON.parse(localStorage.getItem('usuario'));
+        if (usuario && usuario.nombre) {
+            document.getElementById('saludo').innerText = 'Hola, ' + usuario.nombre + ' 💖';
+        } else {
+            document.getElementById('saludo').innerText = 'Hola 💖';
+        }
+    </script>
+</body>
+</html>
